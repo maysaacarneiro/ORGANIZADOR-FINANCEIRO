@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>LOGIN | MEU DINHEIRO</title>
+
+    <link rel="stylesheet" href="login.css">
+    <script src="protecao.js"></script>
+</head>
+
+<body>
+
+    <main class="login-container">
+
+        <div class="icone">💚</div>
+
+        <header class="topo">
+            <h1>MEU DINHEIRO</h1>
+
+            <p>
+                Bem-vindo de volta!
+                Entre na sua conta para continuar organizando
+                sua vida financeira.
+            </p>
+        </header>
+
+        <section class="login">
+
+            <h2>ENTRAR NA MINHA CONTA</h2>
+
+            <p class="descricao">
+                Informe seus dados de acesso.
+            </p>
+
+            <form id="formulario-login">
+
+                <div class="campo">
+
+                    <label for="email">E-MAIL</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Digite seu e-mail"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="senha">SENHA</label>
+
+                    <div class="senha-container">
+
+                        <input
+                            type="password"
+                            id="senha"
+                            name="senha"
+                            placeholder="Digite sua senha"
+                            autocomplete="current-password"
+                            required
+                        >
+
+                        <button
+                            type="button"
+                            id="mostrar-senha"
+                            class="mostrar-senha"
+                        >
+                            MOSTRAR
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <button type="submit" class="botao-entrar">
+                    ENTRAR 💚
+                </button>
+
+                <p
+                    id="mensagem"
+                    class="mensagem"
+                    aria-live="polite"
+                ></p>
+
+            </form>
+
+            <div class="links">
+
+                <p>
+                    AINDA NÃO TEM UMA CONTA?
+                    <a href="cadastro.html">CADASTRE-SE</a>
+                </p>
+
+                <a href="index.html" class="voltar">
+                    ← VOLTAR AO INÍCIO
+                </a>
+
+            </div>
+
+        </section>
+
+        <footer>
+            ORGANIZADOR FINANCEIRO.
+        </footer>
+
+    </main>
+
+    <script src="login.js"></script>
+
+</body>
+
+</html>
