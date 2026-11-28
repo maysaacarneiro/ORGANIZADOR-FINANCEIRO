@@ -1,0 +1,560 @@
+/* =====================================
+   MEU DINHEIRO - DESIGN MODERNO
+===================================== */
+
+:root {
+    --fundo: #0b1410;
+    --fundo-secundario: #101e16;
+    --cartao: #17271d;
+    --cartao-hover: #1d3325;
+    --verde: #a8e890;
+    --verde-claro: #d0f5bd;
+    --verde-escuro: #315b3c;
+    --texto: #f4f8f3;
+    --texto-suave: #9eafa2;
+    --borda: rgba(168, 232, 144, 0.13);
+    --sombra: 0 12px 35px rgba(0, 0, 0, 0.20);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:
+        radial-gradient(ellipse at 80% 0%, #1a3522 0%, transparent 40%),
+        var(--fundo);
+    color: var(--texto);
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =====================================
+   MENU LATERAL
+===================================== */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 260px;
+    height: 100vh;
+    padding: 35px 22px;
+    background: rgba(16, 30, 22, 0.97);
+    border-right: 1px solid var(--borda);
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+
+.logo {
+    color: var(--verde);
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    margin-bottom: 55px;
+}
+
+.menu-titulo {
+    color: #718477;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.sidebar nav a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #b5c5b8;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.sidebar nav a:hover {
+    background: rgba(168, 232, 144, 0.09);
+    color: var(--verde);
+    transform: translateX(4px);
+}
+
+.sidebar nav a.ativo {
+    background: linear-gradient(135deg, #294c32, #1c3825);
+    color: var(--verde-claro);
+    border: 1px solid var(--borda);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* =====================================
+   DICA FINANCEIRA
+===================================== */
+
+.dica {
+    margin-top: auto;
+    background: linear-gradient(145deg, #1e3827, #172a1e);
+    border: 1px solid var(--borda);
+    padding: 21px;
+    border-radius: 16px;
+}
+
+.dica strong {
+    color: var(--verde);
+    font-size: 13px;
+}
+
+.dica p {
+    color: #b4c5b7;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+/* =====================================
+   BOTÃO SAIR DA CONTA
+===================================== */
+
+.botao-sair {
+    width: 100%;
+    margin-top: 20px;
+    padding: 14px;
+
+    background: rgba(255, 100, 100, 0.08);
+
+    border: 1px solid rgba(255, 130, 130, 0.25);
+    border-radius: 12px;
+
+    color: #ffaaaa;
+
+    font-size: 12px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.botao-sair:hover {
+    background: rgba(255, 100, 100, 0.18);
+    border-color: #ff9999;
+    transform: translateY(-2px);
+}
+
+.botao-sair:focus-visible {
+    outline: 2px solid var(--verde);
+    outline-offset: 3px;
+}
+
+/* =====================================
+   CONTEÚDO PRINCIPAL
+===================================== */
+
+.conteudo {
+    width: calc(100% - 260px);
+    margin-left: 260px;
+    padding: 45px 55px;
+    max-width: 1700px;
+}
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.topo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 220px;
+    margin-bottom: 30px;
+}
+
+.topo h1 {
+    color: var(--verde-claro);
+    font-size: clamp(25px, 3vw, 36px);
+    font-weight: 800;
+    letter-spacing: -0.8px;
+    margin-bottom: 16px;
+}
+
+.topo p {
+    color: var(--texto-suave);
+    font-size: 14px;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+}
+
+/* IDENTIFICAÇÃO DO USUÁRIO */
+
+#email-usuario {
+    color: var(--verde);
+    font-size: 13px;
+    margin-bottom: 12px;
+    letter-spacing: 0.3px;
+}
+
+/* =====================================
+   RESUMO FINANCEIRO
+===================================== */
+
+.resumo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+
+.cartao {
+    width: 430px;
+    max-width: 100%;
+    padding: 38px 30px;
+    background:
+        linear-gradient(135deg, #244b30, #172d20);
+    border: 1px solid rgba(168, 232, 144, 0.25);
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: var(--sombra);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.cartao::before {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    background: rgba(168, 232, 144, 0.06);
+    border-radius: 50%;
+    top: -65px;
+    right: -45px;
+}
+
+.cartao:hover {
+    transform: translateY(-5px);
+    border-color: var(--verde);
+}
+
+.cartao h3 {
+    color: #c2d5c5;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    margin-bottom: 22px;
+}
+
+.cartao p {
+    color: var(--verde-claro);
+    font-size: clamp(28px, 4vw, 38px);
+    font-weight: 800;
+    overflow-wrap: anywhere;
+}
+
+.cartao span {
+    display: block;
+    color: #a6bba9;
+    font-size: 11px;
+    line-height: 1.7;
+    margin-top: 18px;
+}
+
+/* =====================================
+   PAINÉIS
+===================================== */
+
+.painel {
+    background: rgba(23, 39, 29, 0.88);
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+    padding: 32px;
+    margin-bottom: 28px;
+    box-shadow: var(--sombra);
+    transition: border-color 0.3s ease;
+}
+
+.painel:hover {
+    border-color: rgba(168, 232, 144, 0.28);
+}
+
+.painel h2 {
+    color: var(--verde-claro);
+    font-size: 20px;
+    font-weight: 750;
+    margin-bottom: 13px;
+}
+
+.painel > p {
+    color: var(--texto-suave);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   ACESSO RÁPIDO
+===================================== */
+
+.atalhos {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.atalho {
+    display: block;
+    padding: 28px;
+    background: linear-gradient(145deg, #20392a, #182b20);
+    border: 1px solid var(--borda);
+    border-radius: 17px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.atalho:hover {
+    transform: translateY(-6px);
+    background: var(--cartao-hover);
+    border-color: var(--verde);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}
+
+.atalho span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 55px;
+    height: 55px;
+    background: rgba(168, 232, 144, 0.10);
+    border: 1px solid var(--borda);
+    border-radius: 15px;
+    font-size: 27px;
+    margin-bottom: 22px;
+}
+
+.atalho h3 {
+    color: var(--verde-claro);
+    font-size: 15px;
+    font-weight: 750;
+    margin-bottom: 12px;
+}
+
+.atalho p {
+    color: var(--texto-suave);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   MENSAGEM MOTIVACIONAL
+===================================== */
+
+.motivacao {
+    text-align: center;
+    background: linear-gradient(145deg, #1c3825, #14251a);
+    padding: 35px;
+}
+
+.motivacao h2 {
+    margin-bottom: 18px;
+}
+
+.motivacao p {
+    color: #b9cbbd;
+    font-size: 13px;
+    line-height: 1.9;
+}
+
+.motivacao p + p {
+    margin-top: 10px;
+}
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+footer {
+    text-align: center;
+    color: #718477;
+    font-size: 11px;
+    letter-spacing: 1px;
+    padding: 28px 0;
+    margin-top: 40px;
+    border-top: 1px solid var(--borda);
+}
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .sidebar {
+        width: 220px;
+        padding: 28px 16px;
+    }
+
+    .conteudo {
+        width: calc(100% - 220px);
+        margin-left: 220px;
+        padding: 30px 22px;
+    }
+
+    .topo h1 {
+        font-size: 27px;
+    }
+
+    .painel {
+        padding: 25px;
+    }
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 22px 18px;
+        border-right: none;
+        border-bottom: 1px solid var(--borda);
+    }
+
+    .logo {
+        font-size: 20px;
+        margin-bottom: 25px;
+    }
+
+    .menu-titulo {
+        margin-bottom: 12px;
+    }
+
+    .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .sidebar nav a {
+        justify-content: center;
+        text-align: center;
+        padding: 12px 7px;
+        font-size: 12px;
+    }
+
+    .sidebar nav a:hover {
+        transform: none;
+    }
+
+    .dica {
+        margin-top: 20px;
+        padding: 16px;
+    }
+
+    .botao-sair {
+        margin-top: 15px;
+    }
+
+    .conteudo {
+        width: 100%;
+        margin-left: 0;
+        padding: 20px 15px;
+    }
+
+    .topo {
+        min-height: 165px;
+        margin-bottom: 20px;
+    }
+
+    .topo h1 {
+        font-size: 25px;
+    }
+
+    .topo p {
+        font-size: 12px;
+    }
+
+    .resumo {
+        margin-bottom: 28px;
+    }
+
+    .cartao {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    .cartao p {
+        font-size: 29px;
+    }
+
+    .painel {
+        padding: 23px 18px;
+        border-radius: 16px;
+        margin-bottom: 20px;
+    }
+
+    .painel h2 {
+        font-size: 18px;
+    }
+
+    .atalhos {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .atalho {
+        padding: 22px;
+    }
+
+    .motivacao {
+        padding: 27px 18px;
+    }
+
+    footer {
+        margin-top: 25px;
+    }
+}
+
+/* =====================================
+   TELAS MUITO PEQUENAS
+===================================== */
+
+@media (max-width: 360px) {
+
+    .sidebar nav {
+        grid-template-columns: 1fr;
+    }
+
+    .topo h1 {
+        font-size: 21px;
+    }
+
+    .cartao p {
+        font-size: 25px;
+    }
+
+    .painel {
+        padding: 20px 14px;
+    }
+}
