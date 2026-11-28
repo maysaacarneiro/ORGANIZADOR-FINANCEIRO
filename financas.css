@@ -1,0 +1,626 @@
+/* =====================================
+   MEU DINHEIRO - FINANÇAS
+   DESIGN MODERNO
+===================================== */
+
+:root {
+    --fundo: #0b1410;
+    --cartao: #17271d;
+    --cartao-hover: #20392a;
+    --verde: #a8e890;
+    --verde-claro: #d0f5bd;
+    --texto: #f4f8f3;
+    --texto-suave: #9eafa2;
+    --borda: rgba(168, 232, 144, 0.13);
+    --vermelho: #ff8585;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background:
+        radial-gradient(ellipse at 80% 0%, #1a3522 0%, transparent 40%),
+        var(--fundo);
+    color: var(--texto);
+    display: flex;
+    min-height: 100vh;
+}
+
+/* =====================================
+   MENU LATERAL
+===================================== */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 260px;
+    height: 100vh;
+    padding: 35px 22px;
+    background: rgba(16, 30, 22, 0.97);
+    border-right: 1px solid var(--borda);
+    display: flex;
+    flex-direction: column;
+    z-index: 10;
+}
+
+.logo {
+    color: var(--verde);
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 55px;
+}
+
+.menu-titulo {
+    color: #718477;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.sidebar nav a {
+    text-decoration: none;
+    color: #b5c5b8;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.sidebar nav a:hover {
+    background: rgba(168, 232, 144, 0.09);
+    color: var(--verde);
+    transform: translateX(4px);
+}
+
+.sidebar nav a.ativo {
+    background: linear-gradient(135deg, #294c32, #1c3825);
+    color: var(--verde-claro);
+    border: 1px solid var(--borda);
+}
+
+/* =====================================
+   DICA FINANCEIRA
+===================================== */
+
+.dica {
+    margin-top: auto;
+    background: linear-gradient(145deg, #1e3827, #172a1e);
+    border: 1px solid var(--borda);
+    padding: 21px;
+    border-radius: 16px;
+}
+
+.dica strong {
+    color: var(--verde);
+    font-size: 13px;
+}
+
+.dica p {
+    color: #b4c5b7;
+    font-size: 12px;
+    line-height: 1.8;
+    margin-top: 12px;
+}
+
+/* =====================================
+   CONTEÚDO
+===================================== */
+
+.conteudo {
+    width: calc(100% - 260px);
+    margin-left: 260px;
+    padding: 45px 55px;
+    max-width: 1700px;
+    min-width: 0;
+}
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.topo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 210px;
+    margin-bottom: 25px;
+}
+
+.subtitulo {
+    display: inline-block;
+    color: var(--verde);
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 13px;
+}
+
+.topo h1 {
+    color: var(--verde-claro);
+    font-size: clamp(26px, 3vw, 36px);
+    font-weight: 800;
+    margin-bottom: 15px;
+}
+
+.topo p {
+    color: var(--texto-suave);
+    font-size: 13px;
+    line-height: 1.8;
+    letter-spacing: 0.5px;
+}
+
+/* =====================================
+   CARTÕES FINANCEIROS
+===================================== */
+
+.resumo-financas {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    margin-bottom: 35px;
+}
+
+.cartao-financeiro {
+    background: linear-gradient(145deg, #1b3022, #14241a);
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+    padding: 27px 22px;
+    min-width: 0;
+    text-align: left;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+.cartao-financeiro:hover {
+    transform: translateY(-5px);
+    border-color: var(--verde);
+}
+
+.icone-cartao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border-radius: 14px;
+    background: rgba(168, 232, 144, 0.10);
+    font-size: 23px;
+    margin-bottom: 22px;
+}
+
+.cartao-financeiro p {
+    color: #c1d0c4;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 0.8px;
+    margin-bottom: 14px;
+}
+
+.cartao-financeiro h2 {
+    color: var(--verde-claro);
+    font-size: clamp(20px, 2vw, 27px);
+    font-weight: 800;
+    margin-bottom: 13px;
+    overflow-wrap: anywhere;
+}
+
+.cartao-financeiro span {
+    color: var(--texto-suave);
+    font-size: 10px;
+    letter-spacing: 0.5px;
+}
+
+.entrada-card {
+    border-top: 3px solid #8fdc83;
+}
+
+.gasto-card {
+    border-top: 3px solid #e98282;
+}
+
+.gasto-card .icone-cartao {
+    background: rgba(255, 133, 133, 0.10);
+}
+
+.gasto-card h2 {
+    color: #ffaaaa;
+}
+
+/* =====================================
+   PAINÉIS
+===================================== */
+
+.painel {
+    background: rgba(23, 39, 29, 0.90);
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+    padding: 32px;
+    margin-bottom: 28px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.titulo-painel {
+    margin-bottom: 25px;
+}
+
+.titulo-painel h2 {
+    color: var(--verde-claro);
+    font-size: 19px;
+    font-weight: 750;
+    margin-bottom: 10px;
+}
+
+.titulo-painel p {
+    color: var(--texto-suave);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   FORMULÁRIO
+===================================== */
+
+#form-financas {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#form-financas label {
+    color: #d9f9c5;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+#form-financas input,
+#form-financas select {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #354b39;
+    border-radius: 11px;
+    background: #101c14;
+    color: white;
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#form-financas input::placeholder {
+    color: #718176;
+}
+
+#form-financas input:focus,
+#form-financas select:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 0 3px rgba(168, 232, 144, 0.08);
+}
+
+#form-financas select option {
+    background: #17271d;
+    color: white;
+}
+
+/* =====================================
+   BOTÃO ADICIONAR
+===================================== */
+
+.botao-adicionar {
+    margin-top: 12px;
+    padding: 16px;
+    border: none;
+    border-radius: 12px;
+    background: linear-gradient(135deg, #b8f28b, #91d879);
+    color: #17271d;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.botao-adicionar:hover {
+    background: #d0ffad;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(168, 232, 144, 0.15);
+}
+
+/* =====================================
+   HISTÓRICO
+===================================== */
+
+#historico {
+    margin-top: 20px;
+}
+
+.item-financeiro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    flex-wrap: wrap;
+    padding: 20px 5px;
+    border-bottom: 1px solid var(--borda);
+    transition: background 0.2s;
+}
+
+.item-financeiro:hover {
+    background: rgba(168, 232, 144, 0.025);
+}
+
+.item-financeiro:last-child {
+    border-bottom: none;
+}
+
+.item-financeiro > div:first-child {
+    flex: 1;
+    min-width: 120px;
+}
+
+.item-financeiro strong {
+    color: var(--texto);
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.item-financeiro p {
+    color: var(--texto-suave);
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+.valor-entrada {
+    color: var(--verde) !important;
+    font-size: 15px !important;
+    white-space: nowrap;
+}
+
+.valor-gasto {
+    color: var(--vermelho) !important;
+    font-size: 15px !important;
+    white-space: nowrap;
+}
+
+/* =====================================
+   BOTÃO EXCLUIR
+===================================== */
+
+.excluir-financeiro {
+    background: rgba(255, 110, 110, 0.10);
+    color: #ffaaaa;
+    border: 1px solid rgba(255, 110, 110, 0.25);
+    border-radius: 10px;
+    padding: 11px 15px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.excluir-financeiro:hover {
+    background: #663333;
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   MENSAGEM VAZIA
+===================================== */
+
+.mensagem-vazia {
+    color: var(--texto-suave);
+    text-align: center;
+    padding: 35px 15px;
+    background: #101c14;
+    border: 1px dashed var(--borda);
+    border-radius: 13px;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+footer {
+    text-align: center;
+    color: #718477;
+    font-size: 11px;
+    letter-spacing: 0.5px;
+    padding: 28px 0;
+    margin-top: 35px;
+    border-top: 1px solid var(--borda);
+}
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 1100px) {
+
+    .sidebar {
+        width: 220px;
+        padding: 28px 16px;
+    }
+
+    .conteudo {
+        width: calc(100% - 220px);
+        margin-left: 220px;
+        padding: 30px 22px;
+    }
+
+    .resumo-financas {
+        grid-template-columns: 1fr;
+    }
+
+    .cartao-financeiro {
+        display: grid;
+        grid-template-columns: 55px 1fr;
+        align-items: center;
+        column-gap: 15px;
+        padding: 20px;
+    }
+
+    .icone-cartao {
+        grid-row: span 3;
+        margin: 0;
+    }
+
+    .cartao-financeiro p,
+    .cartao-financeiro h2,
+    .cartao-financeiro span {
+        margin-bottom: 5px;
+    }
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: auto;
+        padding: 22px 18px;
+        border-right: none;
+        border-bottom: 1px solid var(--borda);
+    }
+
+    .logo {
+        font-size: 20px;
+        margin-bottom: 25px;
+    }
+
+    .sidebar nav {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px;
+    }
+
+    .sidebar nav a {
+        text-align: center;
+        padding: 12px 7px;
+        font-size: 12px;
+    }
+
+    .sidebar nav a:hover {
+        transform: none;
+    }
+
+    .dica {
+        margin-top: 20px;
+        padding: 16px;
+    }
+
+    .conteudo {
+        width: 100%;
+        margin-left: 0;
+        padding: 20px 15px;
+    }
+
+    .topo {
+        min-height: 160px;
+        margin-bottom: 20px;
+    }
+
+    .topo h1 {
+        font-size: 25px;
+    }
+
+    .topo p {
+        font-size: 12px;
+    }
+
+    .resumo-financas {
+        gap: 13px;
+        margin-bottom: 25px;
+    }
+
+    .cartao-financeiro {
+        padding: 19px 15px;
+    }
+
+    .cartao-financeiro h2 {
+        font-size: 22px;
+    }
+
+    .painel {
+        padding: 23px 18px;
+        border-radius: 16px;
+        margin-bottom: 20px;
+    }
+
+    .titulo-painel h2 {
+        font-size: 17px;
+    }
+
+    .item-financeiro {
+        align-items: flex-start;
+        gap: 12px;
+    }
+
+    .item-financeiro > div:first-child {
+        flex-basis: 100%;
+    }
+
+    .excluir-financeiro {
+        padding: 10px 12px;
+    }
+
+    footer {
+        margin-top: 25px;
+    }
+}
+
+/* TELAS PEQUENAS */
+
+@media (max-width: 360px) {
+
+    .sidebar nav {
+        grid-template-columns: 1fr;
+    }
+
+    .cartao-financeiro {
+        grid-template-columns: 45px 1fr;
+        column-gap: 10px;
+    }
+
+    .cartao-financeiro h2 {
+        font-size: 19px;
+    }
+
+    .painel {
+        padding: 19px 13px;
+    }
+}
