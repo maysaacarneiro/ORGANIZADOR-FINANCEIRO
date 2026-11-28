@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MEU DINHEIRO | ORGANIZADOR FINANCEIRO</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background: #101713;
+            color: #f5f8f5;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .inicio {
+            width: 100%;
+            max-width: 650px;
+            padding: 55px 35px;
+            text-align: center;
+            background: #17231b;
+            border: 1px solid #354b39;
+            border-radius: 22px;
+            box-shadow: 0 10px 35px rgba(0,0,0,0.3);
+        }
+
+        .icone {
+            font-size: 65px;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            color: #b8f28b;
+            font-size: 38px;
+            margin-bottom: 18px;
+        }
+
+        .descricao {
+            color: #a8b8ac;
+            font-size: 16px;
+            line-height: 1.8;
+            margin-bottom: 30px;
+        }
+
+        /* BENEFÍCIOS */
+
+        .beneficios {
+            text-align: center;
+            background: #223328;
+            border: 1px solid #354b39;
+            border-radius: 15px;
+            padding: 22px;
+            margin-bottom: 30px;
+        }
+
+        .beneficios p {
+            color: #d9f9c5;
+            margin: 15px 0;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        /* BOTÕES */
+
+        .botoes {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            max-width: 350px;
+            margin: auto;
+        }
+
+        .botao {
+            display: block;
+            width: 100%;
+            padding: 15px 25px;
+            background: #b8f28b;
+            color: #17231b;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .botao:hover {
+            background: #d0ffad;
+            transform: translateY(-3px);
+        }
+
+        .botao-secundario {
+            background: transparent;
+            color: #b8f28b;
+            border: 1px solid #b8f28b;
+        }
+
+        .botao-secundario:hover {
+            background: #223328;
+            color: #d9f9c5;
+        }
+
+        /* RODAPÉ */
+
+        .rodape {
+            margin-top: 30px;
+            color: #8fa394;
+            font-size: 12px;
+        }
+
+        /* CELULARES */
+
+        @media (max-width: 500px) {
+
+            .inicio {
+                padding: 35px 20px;
+            }
+
+            h1 {
+                font-size: 29px;
+            }
+
+            .descricao {
+                font-size: 14px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <main class="inicio">
+
+        <div class="icone">💚</div>
+
+        <h1>MEU DINHEIRO</h1>
+
+        <p class="descricao">
+            Bem-vindo ao seu organizador financeiro!
+
+            Aprenda a controlar seu dinheiro,
+            organizar seus gastos e conquistar seus sonhos.
+        </p>
+
+        <section class="beneficios">
+
+            <p>Controle suas entradas e seus gastos.</p>
+
+            <p>Crie metas e acompanhe suas economias.</p>
+
+            <p>Acompanhe seu saldo financeiro.</p>
+
+            <p>Desenvolva bons hábitos financeiros.</p>
+
+        </section>
+
+        <div class="botoes">
+
+            <a href="cadastro.html" class="botao">
+                CRIAR MINHA CONTA 💚
+            </a>
+
+            <a href="login.html" class="botao botao-secundario">
+                JÁ TENHO UMA CONTA → ENTRAR
+            </a>
+
+        </div>
+
+        <p class="rodape">
+            ORGANIZADOR FINANCEIRO.
+        </p>
+
+    </main>
+
+</body>
+
+</html>
