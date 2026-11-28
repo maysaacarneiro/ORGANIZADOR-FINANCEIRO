@@ -1,0 +1,380 @@
+/* =====================================
+   MEU DINHEIRO - LOGIN
+===================================== */
+
+/* CONFIGURAÇÕES GERAIS */
+
+:root {
+    --fundo: #101713;
+    --cartao: #17231b;
+    --verde-1: #b8f28b;
+    --verde-2: #d9f9c5;
+    --texto: #f5f8f5;
+    --texto-suave: #a8b8ac;
+    --borda: #354b39;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background:
+        radial-gradient(circle at top, #1b3021, transparent 55%),
+        var(--fundo);
+
+    color: var(--texto);
+
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* =====================================
+   CONTAINER PRINCIPAL
+===================================== */
+
+.login-container {
+    width: 100%;
+    max-width: 480px;
+
+    padding: 40px 35px;
+
+    background: var(--cartao);
+
+    border: 1px solid var(--borda);
+    border-radius: 20px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+
+    transition: 0.3s;
+}
+
+.login-container:hover {
+    border-color: var(--verde-1);
+}
+
+/* =====================================
+   ÍCONE
+===================================== */
+
+.icone {
+    font-size: 60px;
+    margin-bottom: 15px;
+}
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.topo h1 {
+    color: var(--verde-1);
+    font-size: 30px;
+    margin-bottom: 15px;
+    font-weight: 800;
+}
+
+.topo p {
+    color: var(--texto-suave);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* =====================================
+   CARTÃO DE LOGIN
+===================================== */
+
+.login {
+    text-align: left;
+
+    background: #223328;
+
+    border: 1px solid var(--borda);
+    border-radius: 15px;
+
+    padding: 25px;
+}
+
+.login h2 {
+    color: var(--verde-1);
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.descricao {
+    color: var(--texto-suave);
+    font-size: 13px;
+    margin-bottom: 25px;
+}
+
+/* =====================================
+   FORMULÁRIO
+===================================== */
+
+#formulario-login {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.campo label {
+    color: var(--verde-2);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.campo input {
+    width: 100%;
+    min-width: 0;
+
+    padding: 14px;
+
+    background: var(--fundo);
+
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+
+    color: var(--texto);
+    font-size: 14px;
+
+    outline: none;
+
+    transition: 0.3s;
+}
+
+.campo input::placeholder {
+    color: #718176;
+}
+
+.campo input:focus {
+    border-color: var(--verde-1);
+
+    box-shadow: 0 0 5px rgba(184, 242, 139, 0.2);
+}
+
+/* =====================================
+   CAMPO DE SENHA
+===================================== */
+
+.senha-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+.senha-container input {
+    padding-right: 90px;
+}
+
+.mostrar-senha {
+    position: absolute;
+    right: 12px;
+
+    background: transparent;
+    border: none;
+
+    color: var(--verde-1);
+
+    font-size: 11px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.mostrar-senha:hover {
+    color: var(--verde-2);
+}
+
+.mostrar-senha:focus-visible {
+    outline: 2px solid var(--verde-1);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
+/* =====================================
+   BOTÃO ENTRAR
+===================================== */
+
+.botao-entrar {
+    width: 100%;
+
+    padding: 15px;
+
+    margin-top: 5px;
+
+    background: var(--verde-1);
+
+    border: none;
+    border-radius: 10px;
+
+    color: #17231b;
+
+    font-size: 14px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.botao-entrar:hover {
+    background: var(--verde-2);
+    transform: translateY(-3px);
+}
+
+.botao-entrar:active {
+    transform: scale(0.98);
+}
+
+.botao-entrar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.botao-entrar:focus-visible {
+    outline: 2px solid var(--verde-2);
+    outline-offset: 3px;
+}
+
+/* =====================================
+   MENSAGENS
+===================================== */
+
+.mensagem {
+    font-size: 13px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.mensagem.erro {
+    color: #ff9999;
+}
+
+.mensagem.sucesso {
+    color: var(--verde-1);
+}
+
+/* =====================================
+   LINKS
+===================================== */
+
+.links {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.links p {
+    color: var(--texto-suave);
+    font-size: 12px;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.links a {
+    color: var(--verde-1);
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.links a:hover {
+    color: var(--verde-2);
+    text-decoration: underline;
+}
+
+.voltar {
+    display: inline-block;
+    font-size: 12px;
+}
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+footer {
+    color: var(--texto-suave);
+    font-size: 11px;
+    margin-top: 30px;
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 500px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .login-container {
+        padding: 30px 18px;
+    }
+
+    .topo h1 {
+        font-size: 25px;
+    }
+
+    .topo p {
+        font-size: 13px;
+    }
+
+    .login {
+        padding: 20px 15px;
+    }
+
+    .icone {
+        font-size: 52px;
+    }
+
+}
+
+/* =====================================
+   TELAS PEQUENAS
+===================================== */
+
+@media (max-width: 350px) {
+
+    .login-container {
+        padding: 25px 12px;
+    }
+
+    .login h2 {
+        font-size: 17px;
+    }
+
+    .campo input {
+        font-size: 13px;
+        padding: 12px;
+    }
+
+    .senha-container input {
+        padding-right: 78px;
+    }
+
+    .mostrar-senha {
+        font-size: 10px;
+        right: 8px;
+    }
+
+}
