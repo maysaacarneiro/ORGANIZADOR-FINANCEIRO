@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CADASTRO | MEU DINHEIRO</title>
+
+    <link rel="stylesheet" href="cadastro.css">
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <h2 class="logo">💚 MEU DINHEIRO</h2>
+
+        <p class="menu-titulo">MENU PRINCIPAL</p>
+
+        <nav>
+            <a href="index.html">INÍCIO</a>
+            <a href="login.html">ENTRAR</a>
+            <a href="cadastro.html" class="ativo">CADASTRO</a>
+        </nav>
+
+        <div class="dica">
+            <p>
+                PEQUENAS ECONOMIAS PODEM REALIZAR
+                GRANDES SONHOS!
+            </p>
+        </div>
+
+    </aside>
+
+    <main class="conteudo">
+
+        <header class="topo">
+
+            <h1>CRIAR CONTA 💚</h1>
+
+            <p>
+                CADASTRE-SE PARA ORGANIZAR SUA VIDA FINANCEIRA!
+            </p>
+
+        </header>
+
+        <section class="cadastro">
+
+            <h2>SEUS DADOS</h2>
+
+            <p class="descricao">
+                Preencha seus dados para começar sua jornada financeira.
+            </p>
+
+            <form id="formulario-cadastro">
+
+                <div class="campo">
+
+                    <label for="nome">NOME COMPLETO</label>
+
+                    <input
+                        type="text"
+                        id="nome"
+                        name="nome"
+                        placeholder="Digite seu nome"
+                        autocomplete="name"
+                        minlength="3"
+                        required
+                    >
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="email">E-MAIL</label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Digite seu e-mail"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="senha">SENHA</label>
+
+                    <input
+                        type="password"
+                        id="senha"
+                        name="senha"
+                        minlength="8"
+                        placeholder="Mínimo de 8 caracteres"
+                        autocomplete="new-password"
+                        required
+                    >
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="confirmar-senha">CONFIRMAR SENHA</label>
+
+                    <input
+                        type="password"
+                        id="confirmar-senha"
+                        name="confirmar-senha"
+                        minlength="8"
+                        placeholder="Digite sua senha novamente"
+                        autocomplete="new-password"
+                        required
+                    >
+
+                </div>
+
+                <button type="submit">
+                    CRIAR MINHA CONTA 💚
+                </button>
+
+                <p
+                    id="mensagem"
+                    class="mensagem"
+                    aria-live="polite"
+                ></p>
+
+                <p class="link-login">
+                    JÁ TEM UMA CONTA?
+
+                    <a href="login.html">
+                        ENTRAR AQUI
+                    </a>
+                </p>
+
+            </form>
+
+        </section>
+
+        <footer>
+            <p>ORGANIZADOR FINANCEIRO.</p>
+        </footer>
+
+    </main>
+
+    <script src="cadastro.js"></script>
+
+</body>
+
+</html>
