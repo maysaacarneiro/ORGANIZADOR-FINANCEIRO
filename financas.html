@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FINANÇAS | MEU DINHEIRO</title>
+
+    <link rel="stylesheet" href="financas.css">
+    <script src="protecao.js"></script>
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <h2 class="logo">💚 MEU DINHEIRO</h2>
+
+        <p class="menu-titulo">MENU PRINCIPAL</p>
+
+        <nav>
+            <a href="inicio.html">INÍCIO</a>
+            <a href="financas.html" class="ativo">FINANÇAS</a>
+            <a href="metas.html">MINHAS METAS</a>
+        </nav>
+
+        <div class="dica">
+            <strong>💡 DICA FINANCEIRA</strong>
+            <p>
+                ORGANIZAR SEU DINHEIRO HOJE
+                AJUDA A REALIZAR SEUS SONHOS AMANHÃ!
+            </p>
+        </div>
+
+    </aside>
+
+    <main class="conteudo">
+
+        <header class="topo">
+            <div>
+                <span class="subtitulo">CONTROLE FINANCEIRO</span>
+
+                <h1>MINHAS FINANÇAS 💚</h1>
+
+                <p>
+                    ACOMPANHE SEU DINHEIRO E ORGANIZE
+                    SUA VIDA FINANCEIRA.
+                </p>
+            </div>
+        </header>
+
+        <!-- RESUMO FINANCEIRO -->
+
+        <section class="resumo-financas">
+
+            <div class="cartao-financeiro saldo-card">
+                <div class="icone-cartao">💰</div>
+                <p>SALDO DISPONÍVEL</p>
+                <h2 id="saldo">R$ 0,00</h2>
+                <span>SEU DINHEIRO ATUAL</span>
+            </div>
+
+            <div class="cartao-financeiro entrada-card">
+                <div class="icone-cartao">📈</div>
+                <p>TOTAL DE ENTRADAS</p>
+                <h2 id="entradas">R$ 0,00</h2>
+                <span>DINHEIRO RECEBIDO</span>
+            </div>
+
+            <div class="cartao-financeiro gasto-card">
+                <div class="icone-cartao">📉</div>
+                <p>TOTAL DE GASTOS</p>
+                <h2 id="gastos">R$ 0,00</h2>
+                <span>DINHEIRO UTILIZADO</span>
+            </div>
+
+        </section>
+
+        <!-- FORMULÁRIO -->
+
+        <section class="painel">
+
+            <div class="titulo-painel">
+                <div>
+                    <span class="subtitulo">REGISTROS</span>
+                    <h2>➕ ADICIONAR MOVIMENTAÇÃO</h2>
+                    <p>REGISTRE TODO O DINHEIRO QUE ENTRA E SAI.</p>
+                </div>
+            </div>
+
+            <form id="form-financas">
+
+                <div class="campo">
+                    <label for="descricao">DESCRIÇÃO</label>
+
+                    <input
+                        type="text"
+                        id="descricao"
+                        placeholder="Ex.: Mesada, salário, lanche..."
+                        maxlength="100"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="valor">VALOR (R$)</label>
+
+                    <input
+                        type="text"
+                        id="valor"
+                        placeholder="Ex.: 50,00"
+                        inputmode="decimal"
+                        required
+                    >
+                </div>
+
+                <div class="campo">
+                    <label for="tipo">TIPO DE MOVIMENTAÇÃO</label>
+
+                    <select id="tipo" required>
+                        <option value="entrada">
+                            💚 ENTRADA DE DINHEIRO
+                        </option>
+
+                        <option value="gasto">
+                            🔴 GASTO
+                        </option>
+                    </select>
+                </div>
+
+                <button type="submit" class="botao-adicionar">
+                    + ADICIONAR MOVIMENTAÇÃO
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- HISTÓRICO -->
+
+        <section class="painel">
+
+            <div class="titulo-painel">
+                <div>
+                    <span class="subtitulo">ACOMPANHAMENTO</span>
+                    <h2>📋 HISTÓRICO FINANCEIRO</h2>
+                    <p>VEJA TODAS AS SUAS MOVIMENTAÇÕES.</p>
+                </div>
+            </div>
+
+            <div id="historico">
+
+                <p class="mensagem-vazia">
+                    NENHUMA MOVIMENTAÇÃO REGISTRADA AINDA.
+                </p>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>ORGANIZADOR FINANCEIRO.</p>
+        </footer>
+
+    </main>
+
+    <script src="financas.js"></script>
+
+</body>
+</html>
