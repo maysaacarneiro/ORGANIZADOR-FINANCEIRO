@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0b1410">
+
+    <title>Minhas Metas | Meu Dinheiro</title>
+
+    <link rel="stylesheet" href="metas.css">
+    <script src="protecao.js"></script>
+</head>
+
+<body>
+
+    <aside class="sidebar">
+
+        <h2 class="logo">💚 MEU DINHEIRO</h2>
+
+        <p class="menu-titulo">MENU PRINCIPAL</p>
+
+        <nav aria-label="Menu principal">
+            <a href="inicio.html">INÍCIO</a>
+            <a href="financas.html">FINANÇAS</a>
+            <a href="metas.html" class="ativo" aria-current="page">
+                🎯 MINHAS METAS
+            </a>
+        </nav>
+
+        <div class="dica">
+            <strong>💡 LEMBRE-SE</strong>
+            <p>Pequenas economias podem realizar grandes sonhos!</p>
+        </div>
+
+    </aside>
+
+    <main class="conteudo">
+
+        <header class="topo">
+            <div>
+                <span class="subtitulo">PLANEJAMENTO FINANCEIRO</span>
+
+                <h1>Minhas metas 💚</h1>
+
+                <p>
+                    Planeje seus sonhos, economize seu dinheiro
+                    e acompanhe cada conquista!
+                </p>
+            </div>
+        </header>
+
+        <!-- RESUMO -->
+
+        <section class="resumo" aria-label="Resumo das metas">
+
+            <div class="cartao-resumo">
+
+                <div class="icone-resumo">💰</div>
+
+                <p>TOTAL GUARDADO</p>
+
+                <h2 id="total-guardado">R$ 0,00</h2>
+
+                <span>Dinheiro economizado</span>
+
+            </div>
+
+            <div class="cartao-resumo">
+
+                <div class="icone-resumo">🎯</div>
+
+                <p>METAS CRIADAS</p>
+
+                <h2 id="quantidade-metas">0</h2>
+
+                <span>Objetivos financeiros</span>
+
+            </div>
+
+        </section>
+
+        <!-- CRIAR META -->
+
+        <section class="painel">
+
+            <div class="titulo-painel">
+
+                <span class="subtitulo">NOVO OBJETIVO</span>
+
+                <h2>➕ Criar nova meta</h2>
+
+                <p>
+                    Qual é o próximo sonho que você deseja realizar?
+                </p>
+
+            </div>
+
+            <form id="formulario-metas">
+
+                <div class="campo">
+
+                    <label for="nome-meta">NOME DA META</label>
+
+                    <input
+                        type="text"
+                        id="nome-meta"
+                        placeholder="Ex.: Comprar um celular"
+                        maxlength="80"
+                        autocomplete="off"
+                        required
+                    >
+
+                </div>
+
+                <div class="campo">
+
+                    <label for="valor-meta">VALOR TOTAL (R$)</label>
+
+                    <input
+                        type="text"
+                        id="valor-meta"
+                        placeholder="Ex.: 1.500,00"
+                        inputmode="decimal"
+                        maxlength="15"
+                        required
+                    >
+
+                </div>
+
+                <button type="submit" class="botao-principal">
+                    + CRIAR MINHA META
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- LISTA DE METAS -->
+
+        <section class="metas-container">
+
+            <div class="cabecalho-metas">
+
+                <span class="subtitulo">SEUS OBJETIVOS</span>
+
+                <h2>💚 Minhas economias</h2>
+
+                <p>
+                    Cada pequena conquista aproxima você do seu sonho.
+                </p>
+
+            </div>
+
+            <div
+                id="lista-metas"
+                class="lista-metas"
+                aria-live="polite"
+                aria-label="Lista de metas"
+            >
+
+                <p class="vazio">
+                    Você ainda não criou nenhuma meta.
+                    Que tal começar agora? 💚
+                </p>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>MEU DINHEIRO • ORGANIZADOR FINANCEIRO</p>
+        </footer>
+
+    </main>
+
+    <script src="metas.js"></script>
+
+</body>
+</html>
