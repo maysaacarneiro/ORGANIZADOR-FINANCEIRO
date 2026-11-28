@@ -1,0 +1,320 @@
+/* CONFIGURAÇÕES GERAIS */
+
+:root {
+    --fundo: #101713;
+    --cartao: #17231b;
+    --verde-1: #b8f28b;
+    --verde-2: #d9f9c5;
+    --texto: #f5f8f5;
+    --texto-suave: #a8b8ac;
+    --borda: #354b39;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fundo);
+    color: var(--texto);
+    display: flex;
+    min-height: 100vh;
+}
+
+/* MENU LATERAL */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 250px;
+    height: 100vh;
+    padding: 28px 20px;
+    background: #17231b;
+    border-right: 1px solid var(--borda);
+    display: flex;
+    flex-direction: column;
+}
+
+.logo {
+    color: var(--verde-1);
+    font-size: 22px;
+    margin-bottom: 40px;
+}
+
+.menu-titulo {
+    color: var(--texto-suave);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-bottom: 18px;
+}
+
+/* MENU */
+
+.sidebar nav {
+    display: none;
+}
+
+/* DICA FINANCEIRA */
+
+.dica {
+    margin-top: auto;
+    background: #223328;
+    border: 1px solid var(--borda);
+    padding: 18px;
+    border-radius: 14px;
+}
+
+.dica strong {
+    color: var(--verde-1);
+}
+
+.dica p {
+    color: #c1d0c4;
+    font-size: 13px;
+    line-height: 1.7;
+    margin-top: 10px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+
+.conteudo {
+    width: calc(100% - 250px);
+    min-height: 100vh;
+    margin-left: 250px;
+    padding: 35px 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* CABEÇALHO */
+
+.topo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    min-height: 190px;
+    margin-bottom: 10px;
+}
+
+.topo h1 {
+    color: var(--verde-1);
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.topo p {
+    color: var(--texto-suave);
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+/* CARTÃO DE CADASTRO */
+
+.cadastro {
+    width: 100%;
+    max-width: 520px;
+    margin: 0 auto 30px;
+    padding: 32px;
+    background: var(--cartao);
+    border: 1px solid var(--borda);
+    border-radius: 18px;
+    transition: 0.3s;
+}
+
+.cadastro:hover {
+    border-color: var(--verde-1);
+    transform: translateY(-3px);
+}
+
+.cadastro h2 {
+    color: var(--verde-1);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.descricao {
+    color: var(--texto-suave);
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+/* FORMULÁRIO */
+
+#formulario-cadastro {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.campo label {
+    color: var(--verde-2);
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.campo input {
+    width: 100%;
+    padding: 14px;
+    background: var(--fundo);
+    border: 1px solid var(--borda);
+    border-radius: 10px;
+    color: var(--texto);
+    font-size: 14px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.campo input::placeholder {
+    color: #718176;
+}
+
+.campo input:focus {
+    border-color: var(--verde-1);
+    box-shadow: 0 0 5px rgba(184, 242, 139, 0.2);
+}
+
+/* BOTÃO */
+
+#formulario-cadastro button {
+    width: 100%;
+    padding: 15px;
+    margin-top: 8px;
+    background: var(--verde-1);
+    border: none;
+    border-radius: 10px;
+    color: #17231b;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#formulario-cadastro button:hover {
+    background: var(--verde-2);
+    transform: translateY(-3px);
+}
+
+#formulario-cadastro button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* MENSAGENS */
+
+.mensagem {
+    font-size: 14px;
+    text-align: center;
+    line-height: 1.7;
+}
+
+.mensagem.sucesso {
+    color: var(--verde-1);
+}
+
+.mensagem.erro {
+    color: #ff9999;
+}
+
+/* LINK PARA LOGIN */
+
+.link-login {
+    text-align: center;
+    color: var(--texto-suave);
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.link-login a {
+    color: var(--verde-1);
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.link-login a:hover {
+    color: var(--verde-2);
+    text-decoration: underline;
+}
+
+/* RODAPÉ */
+
+footer {
+    text-align: center;
+    color: var(--texto-suave);
+    font-size: 12px;
+    padding: 25px 0;
+    margin-top: auto;
+    border-top: 1px solid var(--borda);
+}
+
+/* TABLETS */
+
+@media (max-width: 900px) {
+    .sidebar {
+        width: 210px;
+        padding: 22px 14px;
+    }
+
+    .conteudo {
+        width: calc(100% - 210px);
+        margin-left: 210px;
+        padding: 25px 18px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 600px) {
+    body {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        min-height: 120px;
+    }
+
+    .logo {
+        margin-bottom: 0;
+    }
+
+    .dica {
+        display: none;
+    }
+
+    .conteudo {
+        width: 100%;
+        min-height: auto;
+        margin-left: 0;
+        padding: 20px 15px;
+    }
+
+    .topo {
+        min-height: 150px;
+    }
+
+    .topo h1 {
+        font-size: 25px;
+    }
+
+    .cadastro {
+        padding: 24px 20px;
+    }
+}
